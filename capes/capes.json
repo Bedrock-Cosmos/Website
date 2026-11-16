@@ -576,6 +576,14 @@
     "category": "Vanilla"
   },
   {
+    "name": "Nacreous Cape",
+    "creator": "Minecraft Dungeons II",
+    "uuid": "d7d25b6c-2d13-4c21-b90d-461fd3f6677b",
+    "icon": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/NacreousCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/MinecraftDungeons/NacreousCape.png",
+    "category": "Vanilla"
+  },
+  {
     "name": "Ominous Cape",
     "creator": "Minecraft Dungeons",
     "uuid": "a04cbd2c-fc46-452a-ad9a-b6aaa24b6a87",
@@ -623,7 +631,15 @@
     "texture": "https://bedrock-cosmos.app/capes/MinecraftDungeonsII/SliceSlayerCape.png",
     "category": "Vanilla"
   },
-    {
+  {
+    "name": "Snow Golem Cape",
+    "creator": "Minecraft Dungeons II",
+    "uuid": "7346e72b-3ec8-4a08-90af-d02de4803aa5",
+    "icon": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SnowGolemCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/MinecraftDungeonsII/SnowGolemCape.png",
+    "category": "Vanilla"
+  },
+  {
     "name": "Soul Cape",
     "creator": "Minecraft Dungeons II",
     "uuid": "a22db560-6235-4171-a286-5f86f5077bff",
