@@ -632,14 +632,6 @@
     "category": "Vanilla"
   },
   {
-    "name": "Snow Golem Cape",
-    "creator": "Minecraft Dungeons II",
-    "uuid": "7346e72b-3ec8-4a08-90af-d02de4803aa5",
-    "icon": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SnowGolemCape.png",
-    "texture": "https://bedrock-cosmos.app/capes/MinecraftDungeonsII/SnowGolemCape.png",
-    "category": "Vanilla"
-  },
-  {
     "name": "Soul Cape",
     "creator": "Minecraft Dungeons II",
     "uuid": "a22db560-6235-4171-a286-5f86f5077bff",
