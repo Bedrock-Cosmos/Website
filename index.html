@@ -76,6 +76,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <title>Bedrock Cosmos | Minecraft Bedrock Custom Capes & Skin Packs</title>
     <link rel="preload" href="css/marketplace.css" as="style" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="css/marketplace.css" />
     <link
       rel="preload"
@@ -95,7 +96,7 @@
         "description": "A free, open-source custom proxy for Minecraft Bedrock Edition that adds custom capes, reveals hidden marketplace packs, restores missing content (capes, animations, and skins) within official packs, and adds a variety of other custom skin packs.",
         "url": "https://bedrock-cosmos.app/",
         "downloadUrl": "https://github.com/Bedrock-Cosmos/Launcher/releases/latest",
-        "softwareVersion": "1.0.1",
+        "softwareVersion": "1.1.5",
         "operatingSystem": "Windows 10, Windows 11, Android",
         "applicationCategory": "GameApplication",
         "screenshot": "https://bedrock-cosmos.app/imgs/home.png",
@@ -225,9 +226,7 @@
             "name": "Does Bedrock Cosmos work on Java Edition?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No, Bedrock Cosmos is designed exclusively for Minecraft Bedrock
-                Edition. If you play Minecraft Java Edition, you can still wear
-                custom capes using our partner MinecraftCapes.net"
+              "text": "No, Bedrock Cosmos is designed exclusively for Minecraft Bedrock Edition. If you play Minecraft Java Edition, you can still wear custom capes using our partner MinecraftCapes.net."
             }
           }
         ]
@@ -485,84 +484,6 @@
         background: rgba(255, 255, 255, 0.18);
       }
 
-      /* ── Android Download Modal ── */
-      .android-backdrop {
-        position: fixed;
-        inset: 0;
-        z-index: 9999;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 1rem;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.2s ease;
-        backdrop-filter: blur(0px);
-        -webkit-backdrop-filter: blur(0px);
-        background: rgba(0, 0, 0, 0);
-      }
-      .android-backdrop.open {
-        opacity: 1;
-        pointer-events: all;
-        backdrop-filter: blur(6px);
-        -webkit-backdrop-filter: blur(6px);
-        background: rgba(0, 0, 0, 0.65);
-      }
-      .android-modal {
-        background: var(--mc-panel, #1a1a2e);
-        border: 2px solid #5b21b6;
-        border-radius: 4px;
-        max-width: 510px;
-        width: 100%;
-        padding: 2rem 2rem 1.6rem;
-        box-shadow:
-          0 0 0 1px rgba(139, 92, 246, 0.15),
-          0 8px 40px rgba(0, 0, 0, 0.6),
-          0 0 60px rgba(91, 33, 182, 0.3);
-        transform: translateY(10px) scale(0.97);
-        transition: transform 0.2s ease;
-        position: relative;
-      }
-      .android-backdrop.open .android-modal {
-        transform: translateY(0) scale(1);
-      }
-      .android-modal-body {
-        font-size: 0.83rem;
-        line-height: 1.7;
-        color: var(--mc-text, #e2e2e2);
-        margin-bottom: 1.5rem;
-      }
-      .android-modal-body strong {
-        color: #8b5cf6;
-      }
-      .android-modal-actions {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-      }
-      .android-dl-btn {
-        width: 100%;
-        padding: 0.65rem 1rem;
-        border-radius: 2px;
-        border: 2px solid #5b21b6;
-        background: #5b21b6;
-        color: #fff;
-        font-size: 0.78rem;
-        font-weight: 800;
-        letter-spacing: 0.07em;
-        text-transform: uppercase;
-        cursor: pointer;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block;
-        transition:
-          background 0.15s,
-          border-color 0.15s;
-      }
-      .android-dl-btn:hover {
-        background: #8b5cf6;
-        border-color: #8b5cf6;
-      }
       .home-hero-stats {
         display: flex;
         align-items: center;
@@ -680,6 +601,27 @@
         padding: 18px 20px;
         min-width: 0;
         text-align: center;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .info-section-link {
+        align-self: center;
+        margin-top: auto;
+        padding: 8px 18px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 2px;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: background 0.15s;
+      }
+      .info-section-link:hover {
+        background: #7c3aed;
       }
       .info-section-text h2 {
         font-size: 0.95rem;
@@ -694,8 +636,8 @@
         line-height: 1.65;
         margin-bottom: 5px;
       }
-      .info-section-text p:last-child {
-        margin-bottom: 0;
+      .info-section-text p:last-of-type {
+        margin-bottom: 14px;
       }
       .info-sections-grid {
         display: grid;
@@ -938,7 +880,7 @@
           </p>
           <div class="home-hero-row">
             <a
-              href="https://github.com/Bedrock-Cosmos/Launcher/releases/download/1.0.1/BedrockCosmosSetup.exe"
+              href="https://github.com/Bedrock-Cosmos/Launcher/releases/latest"
               class="btn-download"
               id="download-btn"
               ><svg
@@ -1004,10 +946,10 @@
             <div class="info-section">
               <div
                 class="info-section-img image-carousel"
-                data-images='["./imgs/home/cape-showcase-1.png", "./imgs/home/cape-showcase-2.png", "./imgs/home/cape-showcase-3.png", "./imgs/home/cape-showcase-4.png"]'
+                data-images='["./imgs/home/cape-showcase-1.webp", "./imgs/home/cape-showcase-2.webp", "./imgs/home/cape-showcase-3.webp", "./imgs/home/cape-showcase-4.webp"]'
               >
                 <img
-                  src="./imgs/home/cape-showcase-1.png"
+                  src="./imgs/home/cape-showcase-1.webp"
                   alt="Minecraft Bedrock Custom Capes"
                   class="carousel-img active"
                   loading="lazy"
@@ -1027,15 +969,16 @@
                   Browse through a multitude of unique designs and equip your
                   favorite cape to stand out in any server or world.
                 </p>
+                <a class="info-section-link" href="/capes/">Browse Capes</a>
               </div>
             </div>
             <div class="info-section">
               <div
                 class="info-section-img image-carousel"
-                data-images='["./imgs/home/marketplace-1.png", "./imgs/home/marketplace-2.png", "./imgs/home/marketplace-3.png", "./imgs/home/marketplace-4.png"]'
+                data-images='["./imgs/home/marketplace-1.webp", "./imgs/home/marketplace-2.webp", "./imgs/home/marketplace-3.webp", "./imgs/home/marketplace-4.webp"]'
               >
                 <img
-                  src="./imgs/home/marketplace-1.png"
+                  src="./imgs/home/marketplace-1.webp"
                   alt="Minecraft Bedrock Marketplace"
                   class="carousel-img active"
                   loading="lazy"
@@ -1052,6 +995,7 @@
                   you discover exclusive content not prominently shown in your
                   region.
                 </p>
+                <a class="info-section-link" href="/skinpacks/">Browse Skin Packs</a>
               </div>
             </div>
             <div class="info-section">
@@ -1080,6 +1024,7 @@
                   Enjoy the full Minecraft Bedrock experience as it was meant to
                   be, with all features fully functional.
                 </p>
+                <a class="info-section-link" href="/changelogs/">See What's Restored</a>
               </div>
             </div>
           </div>
@@ -1089,7 +1034,12 @@
           <div class="home-section-label">Frequently Asked Questions</div>
           <div class="faq-list">
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 What is Bedrock Cosmos?<span class="faq-chevron"
                   ><svg
                     viewBox="0 0 24 24"
@@ -1114,7 +1064,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 Is Bedrock Cosmos safe to use?<span class="faq-chevron"
                   ><svg
                     viewBox="0 0 24 24"
@@ -1138,7 +1093,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 Which platforms does Bedrock Cosmos support?<span
                   class="faq-chevron"
                   ><svg
@@ -1160,7 +1120,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 Will Bedrock Cosmos get me banned?<span class="faq-chevron"
                   ><svg
                     viewBox="0 0 24 24"
@@ -1183,7 +1148,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 Can I upload my own custom capes?<span class="faq-chevron"
                   ><svg
                     viewBox="0 0 24 24"
@@ -1206,7 +1176,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 Does Bedrock Cosmos affect game performance?<span
                   class="faq-chevron"
                   ><svg
@@ -1229,7 +1204,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 How do I get support?<span class="faq-chevron"
                   ><svg
                     viewBox="0 0 24 24"
@@ -1252,7 +1232,12 @@
               </div>
             </div>
             <div class="faq-item-new">
-              <div class="faq-question-new">
+              <div
+                class="faq-question-new"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+              >
                 Does Bedrock Cosmos work on Java Edition?<span
                   class="faq-chevron"
                   ><svg
@@ -1556,48 +1541,6 @@
       <div id="mc-footer-placeholder"></div>
     </main>
 
-    <!-- Android Download Modal -->
-    <div
-      class="android-backdrop"
-      id="androidBackdrop"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="androidModalTitle"
-    >
-      <div class="android-modal">
-        <div class="android-modal-body">
-          <strong>Pocket Cosmos</strong> is the Android edition of Bedrock
-          Cosmos and is built upon a modded version of LeviLauncher's Android
-          app. This allows Bedrock Cosmos's proxy to run on your mobile device
-          out of the box without requiring hardware/network modifications.
-          LeviLauncher and its contributors are not affiliated with Bedrock
-          Cosmos. Feel free to check out their
-          <a
-            href="https://github.com/LiteLDev/LeviLaunchroid"
-            target="_blank"
-            rel="noopener"
-            style="color: #a78bfa; text-decoration: underline"
-            >GitHub repository</a
-          >
-          to view their source code and license terms.<br /><br />
-          <strong
-            >You must own a legitimate copy of Minecraft to use Pocket
-            Cosmos.</strong
-          >
-        </div>
-        <div class="android-modal-actions">
-          <a
-            id="android-modal-dl-btn"
-            href="https://github.com/Bedrock-Cosmos/PocketCosmosLevi/releases"
-            class="android-dl-btn"
-            target="_blank"
-            rel="noopener"
-            >Download APK</a
-          >
-        </div>
-      </div>
-    </div>
-
     <script src="./js/shared.js"></script>
     <script>
       initSharedComponents({ activePath: "/", starCount: 200 });
@@ -1664,6 +1607,27 @@
         // Windows: leave the default HTML as-is, fetchLatestRelease() will update href + label
       }
 
+      // GitHub allows only 60 anonymous API calls per hour per visitor, so
+      // responses are kept for 10 minutes instead of re-fetched on every visit.
+      const GITHUB_CACHE_MS = 10 * 60 * 1000;
+      async function fetchGitHub(path) {
+        const key = `bc-github:${path}`;
+        try {
+          const cached = JSON.parse(sessionStorage.getItem(key));
+          if (cached && Date.now() - cached.time < GITHUB_CACHE_MS)
+            return cached.data;
+        } catch {}
+        const res = await fetch(
+          `https://api.github.com/repos/Bedrock-Cosmos/${path}`,
+        );
+        if (!res.ok) throw new Error(`GitHub API returned ${res.status}`);
+        const data = await res.json();
+        try {
+          sessionStorage.setItem(key, JSON.stringify({ time: Date.now(), data }));
+        } catch {}
+        return data;
+      }
+
       async function fetchLatestRelease() {
         const platform =
           typeof detectPlatform === "function" ? detectPlatform() : "windows";
@@ -1672,22 +1636,11 @@
         const label = document.getElementById("download-btn-label");
 
         if (platform === "android" || platform === "ios") {
+          // The button itself links to /android/, so only the label needs the version
           try {
-            const res = await fetch(
-              "https://api.github.com/repos/Bedrock-Cosmos/PocketCosmosLevi/releases/latest",
-            );
-            const data = await res.json();
+            const data = await fetchGitHub("PocketCosmosLevi/releases/latest");
             const apk = data.assets.find((a) => a.name.endsWith(".apk"));
-            const modalBtn = document.getElementById("android-modal-dl-btn");
-            if (apk) {
-              if (modalBtn) {
-                modalBtn.href = apk.browser_download_url;
-                modalBtn.textContent = `Download ${data.tag_name}`;
-              }
-              if (label) label.textContent = `Download ${data.tag_name}`;
-            } else {
-              if (modalBtn) modalBtn.href = data.html_url;
-            }
+            if (apk && label) label.textContent = `Download ${data.tag_name}`;
           } catch (e) {
             console.error("Error fetching Android release:", e);
           }
@@ -1696,10 +1649,7 @@
 
         // Windows
         try {
-          const res = await fetch(
-            "https://api.github.com/repos/Bedrock-Cosmos/Launcher/releases/latest",
-          );
-          const data = await res.json();
+          const data = await fetchGitHub("Launcher/releases/latest");
           const exe = data.assets.find((a) => a.name.endsWith(".exe"));
           if (exe) {
             btn.href = exe.browser_download_url;
@@ -1713,17 +1663,9 @@
       }
       async function fetchDownloadCount() {
         try {
-          const [launcherRes, pocketRes] = await Promise.all([
-            fetch(
-              "https://api.github.com/repos/Bedrock-Cosmos/Launcher/releases",
-            ),
-            fetch(
-              "https://api.github.com/repos/Bedrock-Cosmos/PocketCosmosLevi/releases",
-            ),
-          ]);
           const [launcherData, pocketData] = await Promise.all([
-            launcherRes.json(),
-            pocketRes.json(),
+            fetchGitHub("Launcher/releases?per_page=100"),
+            fetchGitHub("PocketCosmosLevi/releases?per_page=100"),
           ]);
           const countRepo = (releases) =>
             releases.reduce(
@@ -1736,30 +1678,10 @@
             total + 1630
           ).toLocaleString();
         } catch {
-          document.getElementById("downloadCount").textContent = "220+";
+          document.getElementById("downloadCount").textContent =
+            "115,000+";
         }
       }
-      // ── Android Download Modal ──
-      function openAndroidModal() {
-        var backdrop = document.getElementById("androidBackdrop");
-        if (backdrop) backdrop.classList.add("open");
-      }
-      function closeAndroidModal() {
-        var backdrop = document.getElementById("androidBackdrop");
-        if (backdrop) backdrop.classList.remove("open");
-      }
-      document.addEventListener("DOMContentLoaded", function () {
-        var backdrop = document.getElementById("androidBackdrop");
-        if (backdrop) {
-          backdrop.addEventListener("click", function (e) {
-            if (e.target === this) closeAndroidModal();
-          });
-        }
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape") closeAndroidModal();
-        });
-      });
-
       initDownloadBtn();
       fetchLatestRelease();
       fetchCurrentUsers();
@@ -1773,7 +1695,13 @@
           document
             .querySelectorAll(".faq-item-new")
             .forEach((i) => i.classList.remove("active"));
-          if (!wasActive) item.classList.add("active");
+          document
+            .querySelectorAll(".faq-question-new")
+            .forEach((other) => other.setAttribute("aria-expanded", "false"));
+          if (!wasActive) {
+            item.classList.add("active");
+            q.setAttribute("aria-expanded", "true");
+          }
         });
       });
 

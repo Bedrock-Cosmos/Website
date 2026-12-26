@@ -1,6 +1,6 @@
 # Bedrock Cosmos
 
-> A free, open-source custom proxy for Minecraft Bedrock Edition on Windows that adds custom capes, skin packs, hidden Marketplace highlights, and restored content.
+> A free, open-source custom proxy for Minecraft Bedrock Edition on Windows and Android that adds custom capes, skin packs, hidden Marketplace highlights, and restored content.
 
 Bedrock Cosmos is not affiliated with Mojang Studios or Microsoft. It is a community-built tool that operates as a lightweight client-side proxy — it does not modify game files or provide gameplay advantages.
 
@@ -14,9 +14,10 @@ Bedrock Cosmos is not affiliated with Mojang Studios or Microsoft. It is a commu
 
 ## Platform Support
 - Windows 10 and Windows 11
-- Minecraft Bedrock Edition 1.21.120 and above
+- Minecraft Bedrock Edition 26.3 and above
 - Not compatible with Preview Edition or Education Edition
-- Android support is unofficial/community only; official support is planned
+- Android through Pocket Cosmos (official) or Ambient (Google Play): https://bedrock-cosmos.app/android/
+- iOS is not supported yet
 
 ## Pricing
 Free to download and use. No subscription, no account required.

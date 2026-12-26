@@ -19,7 +19,7 @@
     />
     <link
       rel="canonical"
-      href="https://bedrock-cosmos.app/tools/news-creator/"
+      href="https://bedrock-cosmos.app/tools/news-oreui-editor/"
     />
     <meta name="robots" content="index, follow" />
     <meta property="og:site_name" content="Bedrock Cosmos" />
@@ -32,7 +32,7 @@
     />
     <meta
       property="og:url"
-      content="https://bedrock-cosmos.app/tools/news-creator/"
+      content="https://bedrock-cosmos.app/tools/news-oreui-editor/"
     />
     <meta
       property="og:image"
@@ -57,6 +57,8 @@
     <meta name="twitter:domain" content="bedrock-cosmos.app" />
     <meta name="theme-color" content="#5b21b6" />
     <title>News Creator | Bedrock Cosmos</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../../css/marketplace.css" />
     <style>
       /* ── Minecraft font — used in inbox preview ── */
@@ -1124,7 +1126,6 @@
         >
       </span>
       <div class="mc-topbar-right">
-        <a href="/config/" class="mc-library-btn">My Library</a>
       </div>
     </header>
 
@@ -1792,9 +1793,9 @@ Experience the Tiny Takeover together with Minecraft Realms!</textarea
           cta = g("ctaText");
         const ctaAction = g("ctaAction");
         const extIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:5px;margin-bottom:1px"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
-        const ctaHtml = (ctaAction === "External" ? extIcon : "") + cta;
+        const ctaHtml = (ctaAction === "External" ? extIcon : "") + escHtml(cta);
         const gdCtaHtml =
-          (ctaAction === "External" ? extIcon : "") + (cta || "Play now");
+          (ctaAction === "External" ? extIcon : "") + escHtml(cta || "Play now");
 
         setText("prev-header", header);
 
@@ -1897,6 +1898,11 @@ Experience the Tiny Takeover together with Minecraft Realms!</textarea
         }
       }
 
+      function escHtml(s) {
+        const d = document.createElement("div");
+        d.textContent = s;
+        return d.innerHTML;
+      }
       function setText(id, val) {
         const el = document.getElementById(id);
         if (el) el.textContent = val;
@@ -1945,7 +1951,7 @@ Experience the Tiny Takeover together with Minecraft Realms!</textarea
           if (ctaText) {
             ctaEl.style.display = "block";
             ctaEl.innerHTML =
-              (ctaAction === "External" ? externalIcon : "") + ctaText;
+              (ctaAction === "External" ? externalIcon : "") + escHtml(ctaText);
           } else {
             ctaEl.style.display = "none";
           }

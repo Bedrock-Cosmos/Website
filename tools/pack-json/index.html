@@ -60,6 +60,8 @@
     <meta name="twitter:domain" content="bedrock-cosmos.app" />
     <meta name="theme-color" content="#5b21b6" />
     <title>Pack JSON Generator | Bedrock Cosmos</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../../css/marketplace.css" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
     <style>
@@ -144,6 +146,22 @@
       }
       .step-item:last-child {
         border-right: none;
+      }
+      /* Phones: number above the name, so names are never cut off */
+      @media (max-width: 600px) {
+        .step-item {
+          padding: 8px 3px;
+          font-size: 0.6rem;
+          letter-spacing: 0.02em;
+          line-height: 1.5;
+          white-space: normal;
+        }
+        .step-num {
+          display: block;
+        }
+        .step-dot {
+          display: none;
+        }
       }
       .step-item.active {
         background: var(--cfg-sel);
@@ -602,7 +620,6 @@
         >
       </span>
       <div class="mc-topbar-right">
-        <a href="/config/" class="mc-library-btn">My Library</a>
       </div>
     </header>
 
@@ -622,10 +639,10 @@
         </div>
 
         <div class="step-nav" id="stepNav">
-          <div class="step-item active" data-step="0">01 · Mode</div>
-          <div class="step-item" data-step="1">02 · Creator</div>
-          <div class="step-item" data-step="2">03 · Skin Packs</div>
-          <div class="step-item" data-step="3">04 · Generate</div>
+          <div class="step-item active" data-step="0"><span class="step-num">01</span><span class="step-dot"> · </span>Mode</div>
+          <div class="step-item" data-step="1"><span class="step-num">02</span><span class="step-dot"> · </span>Creator</div>
+          <div class="step-item" data-step="2"><span class="step-num">03</span><span class="step-dot"> · </span>Skin Packs</div>
+          <div class="step-item" data-step="3"><span class="step-num">04</span><span class="step-dot"> · </span>Generate</div>
         </div>
 
         <!-- PAGE 0: MODE -->
@@ -870,7 +887,7 @@
       // Load creators from creators.json on page load
       async function loadCreators() {
         try {
-          const res = await fetch("creators.json");
+          const res = await fetch("../creators.json");
           creatorsList = await res.json();
         } catch (e) {
           // Fallback if fetch fails (e.g. opened as local file)

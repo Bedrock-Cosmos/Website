@@ -579,8 +579,8 @@
     "name": "Nacreous Cape",
     "creator": "Minecraft Dungeons II",
     "uuid": "d7d25b6c-2d13-4c21-b90d-461fd3f6677b",
-    "icon": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/NacreousCape.png",
-    "texture": "https://bedrock-cosmos.app/capes/MinecraftDungeons/NacreousCape.png",
+    "icon": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/NacreousCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/MinecraftDungeonsII/NacreousCape.png",
     "category": "Vanilla"
   },
   {
@@ -860,7 +860,7 @@
     "creator": "Spyynz",
     "uuid": "a36ea909-8876-46a8-bddb-c4116e63c9e6",
     "icon": "https://capes.bedrock-cosmos.app/icons/FireCape1.png",
-    "texture": "https://bedrock-cosmos.app/capes/FireCape1.png",
+    "texture": "https://bedrock-cosmos.app/capes/Fire1.png",
     "category": "Custom"
   },
   {
@@ -956,7 +956,7 @@
     "creator": "Liefubledo",
     "uuid": "86dcf5d2-6a31-4a78-a0fb-53d5f798f641",
     "icon": "https://capes.bedrock-cosmos.app/icons/OakDoorCape.png",
-    "texture": "https://bedrock-cosmos.app/capes/OakDoorCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/OakDoor.png",
     "category": "Custom"
   },
   {
@@ -1004,7 +1004,7 @@
     "creator": "Avalanche_Ali",
     "uuid": "27076531-21e4-4f5a-9e2e-0c6047edb317",
     "icon": "https://capes.bedrock-cosmos.app/icons/PokeBallCape.png",
-    "texture": "https://bedrock-cosmos.app/capes/PokeBallCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/PokeballCape.png",
     "category": "Custom"
   },
   {
@@ -1012,7 +1012,7 @@
     "creator": "JakeMCPE",
     "uuid": "c313e412-c582-4e9a-bd9d-aee981565a72",
     "icon": "https://capes.bedrock-cosmos.app/icons/PotatoCape.png",
-    "texture": "https://bedrock-cosmos.app/capes/PotatoCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/Potato.png",
     "category": "Custom"
   },
   {
@@ -1036,7 +1036,7 @@
     "creator": "Spyynz",
     "uuid": "007b46cc-421c-4ee3-8c7a-a2b63b8582e8",
     "icon": "https://capes.bedrock-cosmos.app/icons/SoulFireCape.png",
-    "texture": "https://bedrock-cosmos.app/capes/SoulFireCape.png",
+    "texture": "https://bedrock-cosmos.app/capes/SoulFire.png",
     "category": "Custom"
   },
   {

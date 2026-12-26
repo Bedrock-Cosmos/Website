@@ -71,6 +71,8 @@
     />
     <meta name="theme-color" content="#161616" />
     <title>Minecraft Bedrock Custom Capes | Bedrock Cosmos</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../css/marketplace.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=VT323&family=Outfit:wght@300;400;500;600;700&display=swap"
@@ -172,8 +174,6 @@
             "@type": "HowToStep",
             "name": "Equip or download the cape",
             "text": "Press Equip in Minecraft to instantly add the custom cape through Bedrock Cosmos, or use Download Cape to save the cape texture file."
-          }
-        ]
           }
         ]
       }
@@ -285,7 +285,6 @@
         >
       </span>
       <div class="mc-topbar-right">
-        <a href="/config/" class="mc-library-btn"> My Library </a>
         <div class="mc-search-wrap" style="display: none"></div>
       </div>
     </header>
@@ -374,7 +373,7 @@
           </a>
         </aside>
 
-        <main class="list-panel">
+        <div class="list-panel">
           <div class="list-header">
             <h1>Custom <em>Capes</em></h1>
             <p>
@@ -399,11 +398,16 @@
                 class="search-input"
                 type="text"
                 id="search"
+                aria-label="Search capes"
                 placeholder="Search capes…"
                 autocomplete="off"
               />
             </div>
-            <select class="filter-select" id="filter-category">
+            <select
+              class="filter-select"
+              id="filter-category"
+              aria-label="Filter capes by category"
+            >
               <option value="">All Categories</option>
               <option value="Vanilla">Vanilla</option>
               <option value="BedrockCosmos">BedrockCosmos</option>
@@ -423,7 +427,7 @@
               No capes match your search.
             </p>
           </div>
-        </main>
+        </div>
       </div>
 
       <div id="mc-footer-placeholder"></div>
@@ -436,7 +440,7 @@
       // ═══════════════════════════════════════════════════════════
       let PACKS = [];
 
-      fetch("https://bedrock-cosmos.app/capes/capes.json")
+      fetch("/capes/capes.json")
         .then((r) => r.json())
         .then((data) => {
           PACKS = data;
@@ -586,6 +590,8 @@
           card.className =
             "cape-card" + (selectedUUID === pack.uuid ? " active" : "");
           card.dataset.uuid = pack.uuid;
+          card.tabIndex = 0;
+          card.setAttribute("role", "button");
           card.innerHTML = `<div class="cape-img-wrap"><img src="${pack.icon}" alt="${pack.name}" loading="lazy" onerror="this.style.opacity='.15'"/></div><div class="cape-card-name">${pack.name}</div>`;
           card.addEventListener("click", () => selectCape(pack));
           grid.insertBefore(card, noResults);

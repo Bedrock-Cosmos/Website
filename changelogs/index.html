@@ -65,6 +65,8 @@
     />
     <meta name="theme-color" content="#5b21b6" />
     <title>Changelogs | Bedrock Cosmos</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../css/marketplace.css" />
   </head>
   <body>
@@ -131,7 +133,6 @@
         >
       </span>
       <div class="mc-topbar-right">
-        <a href="/config/" class="mc-library-btn"> My Library </a>
       </div>
     </header>
 
@@ -150,7 +151,13 @@
 
         <!-- ── Version 1.1.5 ── -->
         <div class="version-block latest">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="true"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.1.5</span>
             <span class="version-badge">Latest</span>
             <span class="version-date">November 7, 2026</span>
@@ -216,7 +223,13 @@
 
         <!-- ── Version 1.1.4 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.1.4</span>
             <span class="version-date">October 18, 2026</span>
             <span class="version-chevron"
@@ -317,7 +330,13 @@
 
         <!-- ── Version 1.1.3 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.1.3</span>
             <span class="version-date">September 26, 2026</span>
             <span class="version-chevron"
@@ -404,7 +423,13 @@
 
         <!-- ── Version 1.1.2 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.1.2</span>
             <span class="version-date">August 21, 2026</span>
             <span class="version-chevron"
@@ -506,7 +531,13 @@
 
         <!-- ── Version 1.1.1 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.1.1</span>
             <span class="version-date">July 18, 2026</span>
             <span class="version-chevron"
@@ -600,7 +631,13 @@
 
         <!-- ── Version 1.1.0 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.1.0</span>
             <span class="version-date">May 30, 2026</span>
             <span class="version-chevron"
@@ -718,7 +755,13 @@
 
         <!-- ── Version 1.0.3 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.0.3</span>
             <span class="version-date">April 2, 2026</span>
             <span class="version-chevron"
@@ -818,7 +861,13 @@
 
         <!-- ── Version 1.0.2 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.0.2</span>
             <span class="version-date">April 1, 2026</span>
             <span class="version-chevron"
@@ -961,7 +1010,13 @@
 
         <!-- ── Version 1.0.1 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.0.1</span>
             <span class="version-date">March 25, 2026</span>
             <span class="version-chevron"
@@ -1079,7 +1134,13 @@
 
         <!-- ── Version 1.0.0 ── -->
         <div class="version-block collapsed">
-          <div class="version-header" onclick="toggleBlock(this)">
+          <div
+            class="version-header"
+            role="button"
+            tabindex="0"
+            aria-expanded="false"
+            onclick="toggleBlock(this)"
+          >
             <span class="version-number">Version 1.0.0</span>
             <span class="version-date">March 21, 2026</span>
             <span class="version-chevron"
@@ -1364,7 +1425,10 @@
 
     <script>
       function toggleBlock(header) {
-        header.closest(".version-block").classList.toggle("collapsed");
+        const collapsed = header
+          .closest(".version-block")
+          .classList.toggle("collapsed");
+        header.setAttribute("aria-expanded", String(!collapsed));
       }
     </script>
     <script src="../js/shared.js"></script>

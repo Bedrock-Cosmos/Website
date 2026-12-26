@@ -17,6 +17,15 @@ function toggleMobileSidebar() {
   );
 }
 
+/* ─── Keyboard Support ───────────────────────────────────────── */
+// Lets Enter/Space activate clickable elements marked with role="button".
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  if (!e.target.matches?.('[role="button"]')) return;
+  e.preventDefault();
+  e.target.click();
+});
+
 /* ─── Stars Generator ────────────────────────────────────────── */
 /**
  * Populates a stars container with randomly-placed star divs.
@@ -62,7 +71,7 @@ function getSidebarHTML(activePath = "") {
         svg: `<path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/>`,
       },
       {
-        href: "/articles",
+        href: "/articles/",
         label: "Articles",
         svg: `<path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/>`,
       },
@@ -165,7 +174,7 @@ function getDownloadLink() {
  * Returns the shared footer HTML string.
  * The Download link automatically adapts to the visitor's platform:
  *   - Android → /android/  (Android robot icon)
- *   - iOS     → /ios/       (Apple icon)
+ *   - iOS     → /android/   (Apple icon)
  *   - Default → GitHub releases (Windows icon)
  */
 function getFooterHTML() {

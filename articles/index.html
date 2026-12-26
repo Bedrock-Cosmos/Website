@@ -80,6 +80,8 @@
     <link rel="preconnect" href="https://bedrock-cosmos.app" />
     <link rel="dns-prefetch" href="https://bedrock-cosmos.app" />
     <title>Articles &amp; Guides | Bedrock Cosmos</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&display=swap" />
     <link rel="stylesheet" href="../css/marketplace.css" />
 
     <!-- ══ SCHEMA: Organization ══ -->
@@ -759,9 +761,11 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 0.5rem;
+        flex-wrap: wrap;
+        gap: 0 0.5rem;
       }
       .ap-date {
+        white-space: nowrap;
         font-size: 0.68rem;
         color: var(--mc-muted);
         margin: 0;
@@ -858,7 +862,6 @@
         >
       </span>
       <div class="mc-topbar-right">
-        <a href="/config/" class="mc-library-btn">My Library</a>
       </div>
     </header>
 
@@ -918,7 +921,7 @@
           keywords:
             "cape physics, Minecraft Bedrock, dynamic cape animation, Bedrock Cosmos, shoulder pieces, resource pack, Bedrock Edition 26.10",
           thumb:
-            "https://bedrock-cosmos.app/thumbnails/CapePhysics_thumbnail.jpg",
+            "/thumbnails/CapePhysics_thumbnail.jpg",
         },
         {
           slug: "how-to-get-any-cape-bedrock-glitch",
@@ -933,7 +936,7 @@
           keywords:
             "Minecraft Bedrock cape glitch, 1.16.0 cape bug, Bedrock Cosmos, ItsMe James, ibxtoycat, cape exploit, cosmetics",
           thumb:
-            "https://bedrock-cosmos.app/articles/how-to-get-any-cape-bedrock-glitch/nether-update-capes-tab.png",
+            "/articles/how-to-get-any-cape-bedrock-glitch/nether-update-capes-tab.webp",
         },
         {
           slug: "how-to-unlock-evoker-village-attack-items",
@@ -947,7 +950,7 @@
           tag: "#character-creator",
           keywords:
             "Evoker Hooded Mantle, Vex Plumed Wings, Minecraft Bedrock, character creator, LEGO Minecraft 21596, Evoker Village Attack, redeem code, Bedrock Cosmos",
-          thumb: "https://bedrock-cosmos.app/articles/how-to-unlock-evoker-village-attack-items/thumbnail.png",
+          thumb: "/articles/how-to-unlock-evoker-village-attack-items/thumbnail.webp",
         },
         {
           slug: "how-to-unlock-ender-dragon-wings",
@@ -961,7 +964,7 @@
           tag: "#character-creator",
           keywords:
             "Ender Dragon Wings, Minecraft Bedrock, character creator, LEGO Minecraft 21595, The Ender Dragon, redeem code, back item, Bedrock Cosmos",
-          thumb: "https://bedrock-cosmos.app/articles/how-to-unlock-ender-dragon-wings/thumbnail.png",
+          thumb: "/articles/how-to-unlock-ender-dragon-wings/thumbnail.webp",
         },
         {
           slug: "how-to-unlock-diamond-skullcap",
@@ -975,7 +978,7 @@
           tag: "#character-creator",
           keywords:
             "Diamond Skullcap, Minecraft Bedrock, character creator, LEGO Minecraft 21594, The Skeleton, redeem code, headwear, Bedrock Cosmos",
-          thumb: "https://bedrock-cosmos.app/articles/how-to-unlock-diamond-skullcap/thumbnail.png",
+          thumb: "/articles/how-to-unlock-diamond-skullcap/thumbnail.webp",
         },
         {
           slug: "how-to-get-the-crafter-cape",
@@ -990,7 +993,7 @@
           keywords:
             "Crafter Cape Minecraft, how to get Crafter Cape, Minecraft TwitchCon cape, TwitchCon 2026 Minecraft, Bedrock Cosmos capes",
           thumb:
-            "https://bedrock-cosmos.app/articles/how-to-get-the-crafter-cape/crafter-cape.png",
+            "/articles/how-to-get-the-crafter-cape/crafter-cape.webp",
         },
         {
           slug: "how-to-get-tiny-takeover-cape",
@@ -1005,7 +1008,7 @@
           keywords:
             "Tiny Takeover cape, Minecraft Bedrock, Minecraft Java, Bedrock Cosmos, Essential Mod, cape unlock, cosmetics",
           thumb:
-            "https://bedrock-cosmos.app/articles/how-to-get-tiny-takeover-cape/tiny-takeover-cape.png",
+            "/articles/how-to-get-tiny-takeover-cape/tiny-takeover-cape.webp",
         },
       ];
 
@@ -1049,7 +1052,7 @@
             </a>
             <meta itemprop="url" content="https://bedrock-cosmos.app/articles/${a.slug}/" />
             <meta itemprop="description" content="${a.description}" />
-            <meta itemprop="image" content="${a.thumb}" />
+            <meta itemprop="image" content="https://bedrock-cosmos.app${a.thumb}" />
             <meta itemprop="dateModified" content="${a.isoDate}" />
             <span itemprop="author" itemscope itemtype="https://schema.org/Organization" style="display:none">
               <meta itemprop="name" content="Bedrock Cosmos" />
@@ -1085,7 +1088,7 @@
     </script>
     <script src="../js/shared.js"></script>
     <script>
-      initSharedComponents({ activePath: "/articles" });
+      initSharedComponents({ activePath: "/articles/" });
     </script>
   </body>
 </html>

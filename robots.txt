@@ -2,7 +2,6 @@ User-agent: *
 Allow: /
 
 # Disallow non-public / utility paths
-Disallow: /config/
 Disallow: /.vscode/
 Disallow: /*?q=
 

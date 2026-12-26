@@ -1006,7 +1006,7 @@
     },
     {
       "name": "Snow Flake",
-      "image": "https://bedrock-cosmos.app/imgs/Festive/SnowFlake.png",
+      "image": "https://bedrock-cosmos.app/imgs/Festive/Snowflake.png",
       "stats": {
         "isTrusted": true,
         "worksOnHive": false
@@ -1134,7 +1134,7 @@
     },
     {
       "name": "tomte",
-      "image": "https://bedrock-cosmos.app/imgs/Festive/tomte.png",
+      "image": "https://bedrock-cosmos.app/imgs/Festive/Tomte.png",
       "stats": {
         "isTrusted": false,
         "worksOnHive": false
